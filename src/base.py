@@ -1,0 +1,1 @@
+TOKEN = 'telbot token'
